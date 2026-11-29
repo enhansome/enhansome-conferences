@@ -53,7 +53,7 @@
             "open_issues": 4,
             "owner": "papers-we-love",
             "repo": "papers-we-love",
-            "stars": 111927,
+            "stars": 111950,
             "topics": [
               "awesome",
               "computer-science",
@@ -117,7 +117,7 @@
                 "open_issues": 16,
                 "owner": "matteofigus",
                 "repo": "awesome-speaking",
-                "stars": 2015,
+                "stars": 2017,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -205,7 +205,7 @@
                 "open_issues": 2,
                 "owner": "Lascorbe",
                 "repo": "CocoaConferences",
-                "stars": 1131,
+                "stars": 1132,
                 "topics": []
               },
               "first_seen": "2026-08-28T08:00:43.486Z"
@@ -321,7 +321,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T05:33:22.714Z",
+    "last_updated": "2026-11-29T04:40:21.646Z",
     "original_repository_info": {
       "archived": false,
       "description": ":ticket: A list of awesome conferences",
