@@ -53,7 +53,7 @@
             "open_issues": 4,
             "owner": "papers-we-love",
             "repo": "papers-we-love",
-            "stars": 112021,
+            "stars": 112060,
             "topics": [
               "awesome",
               "computer-science",
@@ -114,10 +114,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-09-11T12:09:17Z",
-                "open_issues": 16,
+                "open_issues": 15,
                 "owner": "matteofigus",
                 "repo": "awesome-speaking",
-                "stars": 2018,
+                "stars": 2017,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -201,7 +201,7 @@
                 "id": 13382895,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-11-17T08:52:55Z",
+                "last_commit": "2026-12-02T03:12:59Z",
                 "open_issues": 2,
                 "owner": "Lascorbe",
                 "repo": "CocoaConferences",
@@ -270,7 +270,7 @@
                 "open_issues": 0,
                 "owner": "planetruby",
                 "repo": "conferences",
-                "stars": 260,
+                "stars": 259,
                 "topics": [
                   "awesome",
                   "camps",
@@ -321,7 +321,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T13:06:43.916Z",
+    "last_updated": "2026-12-02T19:14:12.777Z",
     "original_repository_info": {
       "archived": false,
       "description": ":ticket: A list of awesome conferences",
